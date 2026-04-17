@@ -10,7 +10,7 @@ const icons = {
 
 export default function Skills() {
   return (
-    <div className="grid grid-cols-2 gap-3">
+    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-2">
       {SKILLS.slice(0, 2).map((skillGroup) => (
         <div key={skillGroup.category} className="skill-group">
           <span className="mb-2 block text-[10px] font-bold uppercase tracking-[1px] text-indigo-400">

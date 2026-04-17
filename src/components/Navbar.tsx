@@ -3,9 +3,9 @@ import { Menu, FileText, Github, Linkedin } from 'lucide-react';
 
 export default function Navbar() {
   return (
-    <nav className="flex h-[60px] items-center justify-between border-b border-zinc-800 bg-zinc-950/80 px-10 sticky top-0 z-[100]">
+    <nav className="flex h-[60px] items-center justify-between border-b border-zinc-800 bg-zinc-950/80 px-4 sm:px-10 sticky top-0 z-[100]">
       <div className="flex items-center gap-2">
-        <span className="text-sm font-bold tracking-[2px] uppercase text-zinc-100">
+        <span className="text-[12px] font-bold tracking-[2px] uppercase text-zinc-100 sm:text-sm">
           Victor Eyoma <span className="text-indigo-500">_</span>
         </span>
       </div>

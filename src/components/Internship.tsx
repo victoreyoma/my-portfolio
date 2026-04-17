@@ -7,7 +7,7 @@ export default function Internship() {
       <span className="mb-3 block text-[10px] font-bold uppercase tracking-[1px] text-indigo-400">
         SkillAhead Internship Spotlight
       </span>
-      <div className="grid grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div className="evolution-col">
           <h4 className="mb-1.5 text-[12px] font-bold text-zinc-100">Data Analysis</h4>
           <p className="text-[11px] leading-[1.4] text-zinc-400">

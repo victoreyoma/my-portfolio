@@ -32,7 +32,7 @@ export default function Projects() {
         <span className="mb-3 block text-[10px] font-bold uppercase tracking-[1px] text-indigo-400">
           Lab 02 // AI Research Grid
         </span>
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3">
           {PROJECTS.ai.map((project) => (
             <MiniProjectCard key={project.id} {...project} />
           ))}
@@ -44,9 +44,9 @@ export default function Projects() {
         <span className="mb-3 block text-[10px] font-bold uppercase tracking-[1px] text-indigo-400">
           Lab 03 // Engineering Lab
         </span>
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3">
           {PROJECTS.engineering.map((project, idx) => (
-            <div key={project.id} className={`${idx === 0 ? 'col-span-2' : ''}`}>
+            <div key={project.id} className={`${idx === 0 ? 'sm:col-span-2' : ''}`}>
               <MiniProjectCard {...project} />
             </div>
           ))}
