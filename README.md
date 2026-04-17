@@ -1,20 +1,53 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Victor Eyoma - Personal Portfolio
 
-# Run and deploy your AI Studio app
+Welcome to my personal portfolio repository! This is a fast, responsive, and modern web application built to showcase my projects, skills, and professional experience as a Software Engineer, Data Scientist, and problem solver.
 
-This contains everything you need to run your app locally.
+## 🚀 Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/2a57fcb8-53c1-4851-8250-a2fec65e7605
+- **Frontend Framework:** React 19 + Vite
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS v4
+- **Icons:** Lucide React
+- **Animations:** Motion
 
-## Run Locally
+## 🛠️ Features
 
-**Prerequisites:**  Node.js
+- **Responsive Design:** Fully optimized for mobile, tablet, and desktop views.
+- **Modern UI/UX:** Clean aesthetics powered by Tailwind CSS v4 with smooth animations.
+- **Projects Showcase:** A look at my diverse background including:
+  - Full-stack applications (e.g., *My E-learning Platform*)
+  - Data Science & Machine Learning models (e.g., *Breast Cancer Prediction System*, *Face Emotion Recognition*)
+  - Algorithm/Logic projects (e.g., *ZOF Solver*)
+- **Skills Matrix:** Organized breakdown of my technical toolkit across Full-Stack, Data Science, and Blockchain.
 
+## 💻 Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+To run this project locally, make sure you have Node.js installed.
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/victoreyoma/my-portfolio.git
+   cd my-portfolio
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to the local server URL (usually `http://localhost:3000` or similar).
+
+## 📂 Project Structure
+
+- `src/components/`: Contains all reusable UI components (`Hero`, `Projects`, `Skills`, `Navbar`, etc.).
+- `src/constants.ts`: A centralized configuration file where all portfolio data (projects, skills, metadata) is kept. This makes updating content effortless!
+- `src/index.css`: Global stylesheets and base Tailwind configurations.
+
+## 📫 Let's Connect
+
+Feel free to check out my other repositories on my [GitHub Profile](https://github.com/victoreyoma) or reach out for collaborations!
